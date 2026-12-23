@@ -10,14 +10,14 @@
   "background_color": "#0B2545",
   "theme_color": "#0B2545",
   "icons": [
-    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
-    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
-    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
   ],
   "shortcuts": [
-    { "name": "快速查看", "short_name": "快速查看", "url": "./?go=quick", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] },
-    { "name": "記一筆", "short_name": "記一筆", "url": "./?go=add", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] },
-    { "name": "今日當沖", "short_name": "當沖", "url": "./?go=day", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] },
-    { "name": "股息", "short_name": "股息", "url": "./?go=div", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] }
+    { "name": "快速查看", "short_name": "快速查看", "url": "./?go=quick", "icons": [{ "src": "icon-192.png", "sizes": "192x192" }] },
+    { "name": "記一筆", "short_name": "記一筆", "url": "./?go=add", "icons": [{ "src": "icon-192.png", "sizes": "192x192" }] },
+    { "name": "今日當沖", "short_name": "當沖", "url": "./?go=day", "icons": [{ "src": "icon-192.png", "sizes": "192x192" }] },
+    { "name": "股息", "short_name": "股息", "url": "./?go=div", "icons": [{ "src": "icon-192.png", "sizes": "192x192" }] }
   ]
 }

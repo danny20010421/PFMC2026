@@ -11,8 +11,8 @@
   <meta name="format-detection" content="telephone=no">
   <title>資產羅盤 Asset Compass</title>
   <link rel="manifest" href="manifest.webmanifest">
-  <link rel="icon" href="icons/favicon-32.png" type="image/png" sizes="32x32">
-  <link rel="apple-touch-icon" href="icons/icon-180.png">
+  <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="icon-180.png">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="application-name" content="資產羅盤">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -5340,7 +5340,7 @@ var L0 = FC.cats(S.data, type); if (L0.indexOf(cat) < 0) cat = !isNew && type ==
   function inApp() { return /Line\/|FBAN|FBAV|Instagram/i.test(navigator.userAgent); }
   function installHTML() {
     if (GAS || isStandalone() || LS.get('fc_inst_x') || window.innerWidth >= 1024) return '';
-    return '<div class="install" id="instCard"><img src="icons/icon-192.png" alt=""><div class="mid"><b>加到手機桌面</b><span class="d">像 App 一樣一鍵開啟，長按圖示可「快速查看」與「記一筆」</span></div><button type="button" class="btn btn-sm" id="instGo">安裝</button><button type="button" class="icon-btn" id="instX" aria-label="不再顯示">' + I.close + '</button></div>';
+    return '<div class="install" id="instCard"><img src="icon-192.png" alt=""><div class="mid"><b>加到手機桌面</b><span class="d">像 App 一樣一鍵開啟，長按圖示可「快速查看」與「記一筆」</span></div><button type="button" class="btn btn-sm" id="instGo">安裝</button><button type="button" class="icon-btn" id="instX" aria-label="不再顯示">' + I.close + '</button></div>';
   }
   function installFlow() {
     if (deferredPrompt) { deferredPrompt.prompt(); deferredPrompt.userChoice.then(function (c) { if (c.outcome === 'accepted') LS.set('fc_inst_x', '1'); deferredPrompt = null; keepScroll(); }); return; }
